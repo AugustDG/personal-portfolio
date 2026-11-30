@@ -1,0 +1,39 @@
+name = "portfolio-cms"
+main = "src/index.ts"
+compatibility_date = "2026-11-01"
+compatibility_flags = ["nodejs_compat"]
+
+# Cloudflare Workers settings
+workers_dev = true
+routes = [{ pattern = "cms.augustopinheiro.com", custom_domain = true }]
+
+# D1 Database
+[[d1_databases]]
+binding = "DB"
+database_name = "portfolio-cms-db"
+database_id = "3716833d-9975-463f-b57c-c84557ac1e68"
+
+migrations_dir = "./node_modules/@sonicjs-cms/core/migrations"
+
+# R2 Bucket for media storage
+[[r2_buckets]]
+binding = "MEDIA_BUCKET"
+bucket_name = "portfolio-cms-media"
+
+# KV namespace for the cache plugin + cross-isolate bootstrap fast-path.
+# REQUIRED for good TTFB: without it every cold isolate re-runs the full D1
+# bootstrap (~10s+ first byte). With it, only the first isolate per deploy pays
+# that cost and the rest skip it via a ~10ms KV read.
+[[kv_namespaces]]
+binding = "CACHE_KV"
+id = "6529d9192730442cbf54a048f5d9f186"
+
+# Environment variables
+[vars]
+ENVIRONMENT = "production"
+BETTER_AUTH_URL = "https://cms.augustopinheiro.com"
+CORS_ORIGINS = "http://localhost:3000,http://127.0.0.1:3000,https://augustopinheiro.com"
+
+# Observability
+[observability]
+enabled = true

@@ -10,10 +10,11 @@
         "format": "prettier --write .",
         "pages:build": "next-on-pages",
         "pages:preview": "wrangler pages dev .vercel/output/static",
-        "prepare": "husky"
+        "prepare": "husky",
+        "cms:dev": "pnpm -C cms dev",
+        "cms:deploy": "pnpm -C cms run deploy"
     },
     "dependencies": {
-        "@directus/sdk": "^16.0.0",
         "clsx": "^2.1.1",
         "framer-motion": "^11.0.0",
         "lucide-react": "^0.436.0",

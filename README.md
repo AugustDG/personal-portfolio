@@ -19,7 +19,7 @@ Although, it's built with modern web tools, my aim is not to showcase my web dev
 - Blog (listing + detail w/ reading time) – rich markdown & code highlight
 - Photos (listing + photos detail with images)
 - Global client-side search (projects/blogs/photos) via MiniSearch
-- Directus CMS integration (fetching public collections via REST)
+- SonicJS CMS integration (public REST API, media resized by Cloudflare Image Transformations)
 - Lightbox / zoomable images (pan/zoom)
 - Embed video, code blocks (MDX or react-markdown + remark/rehype plugins)
 - Animations (Framer Motion)

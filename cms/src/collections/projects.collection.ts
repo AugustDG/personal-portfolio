@@ -1,0 +1,36 @@
+import type { CollectionConfig } from '@sonicjs-cms/core'
+
+export default {
+  name: 'projects',
+  displayName: 'Projects',
+  slug: 'projects',
+  description: 'Portfolio projects',
+  icon: '🛠️',
+  schema: {
+    type: 'object',
+    properties: {
+      title: { type: 'string', title: 'Title', required: true, maxLength: 200 },
+      slug: { type: 'slug', title: 'Slug', required: true, maxLength: 200 },
+      description: { type: 'textarea', title: 'Description', required: true },
+      body: { type: 'textarea', title: 'Body (Markdown)', helpText: 'Markdown; raw HTML such as iframes is allowed.' },
+      featured: { type: 'boolean', title: 'Featured', default: false },
+      started_at: { type: 'date', title: 'Started' },
+      ended_at: { type: 'date', title: 'Ended', helpText: 'Leave empty if ongoing.' },
+      tools: { type: 'array', title: 'Tools', items: { type: 'string' } },
+      tags: { type: 'array', title: 'Tags', items: { type: 'string' } },
+      collaborators: { type: 'array', title: 'Collaborators', items: { type: 'string' } },
+      header_image: { type: 'media', title: 'Header image' },
+      live_url: { type: 'url', title: 'Live URL' },
+      github_url: { type: 'url', title: 'GitHub URL' },
+    },
+    required: ['title', 'slug', 'description'],
+  },
+  listFields: ['title', 'featured', 'started_at', 'status'],
+  searchFields: ['title', 'description'],
+  defaultSort: 'createdAt',
+  defaultSortOrder: 'desc',
+  managed: true,
+  isActive: true,
+  access: { public: ['read'] },
+  cache: { enabled: true, ttl: 60 },
+} satisfies CollectionConfig

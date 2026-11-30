@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server';
-import { getBlogs } from '@/lib/directus';
+import { getBlogs } from '@/lib/cms';
 
 export const revalidate = 60; // 1 minute
 

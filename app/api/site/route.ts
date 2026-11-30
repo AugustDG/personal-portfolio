@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server';
-import { getSiteMeta } from '@/lib/directus';
+import { getSiteMeta } from '@/lib/cms';
 
 // Cache for 1 minute and allow 30 seconds stale while revalidating
 export const revalidate = 60; // ISR-like caching for this Route Handler

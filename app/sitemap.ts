@@ -1,5 +1,5 @@
 import { MetadataRoute } from "next";
-import { getBlogs, getProjects, getPhotoGalleries } from "@/lib/directus";
+import { getBlogs, getProjects, getPhotoGalleries } from "@/lib/cms";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const base = (process.env.PUBLIC_URL || "").replace(/\/$/, "");

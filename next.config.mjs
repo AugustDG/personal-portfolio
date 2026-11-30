@@ -1,11 +1,10 @@
 /** @type {import('next').NextConfig} */
-const directusUrl = process.env.PUBLIC_DIRECTUS_URL;
-let directusPattern = null;
+let cmsPattern = null;
 
 try {
-  if (directusUrl) {
-    const u = new URL(directusUrl);
-    directusPattern = {
+  if (process.env.CMS_URL) {
+    const u = new URL(process.env.CMS_URL);
+    cmsPattern = {
       protocol: u.protocol.replace(":", ""),
       hostname: u.hostname,
     };
@@ -16,9 +15,11 @@ try {
 
 const nextConfig = {
   images: {
+    loader: "custom",
+    loaderFile: "./lib/image-loader.ts",
     remotePatterns: [
       { protocol: "https", hostname: "**.augustopinheiro.com" },
-      ...(directusPattern ? [directusPattern] : []),
+      ...(cmsPattern ? [cmsPattern] : []),
     ],
   },
 };
