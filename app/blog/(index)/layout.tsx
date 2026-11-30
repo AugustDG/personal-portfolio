@@ -2,7 +2,6 @@ import type { ReactNode } from "react";
 import type { Metadata } from "next";
 import TwoColumnWithSidebar from "@/components/layout/TwoColumnWithSidebar";
 
-export const runtime = "edge";
 
 export const metadata: Metadata = {
   alternates: {

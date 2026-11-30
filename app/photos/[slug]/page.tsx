@@ -5,7 +5,6 @@ import { getPhotoGallery, getPhotoGalleries } from '@/lib/cms';
 import { PageProps } from '@/lib/types';
 import { BackLink } from '@/components/BackLink';
 
-export const runtime = 'edge';
 
 export async function generateMetadata({
   params,

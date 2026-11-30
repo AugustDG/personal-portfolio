@@ -4,7 +4,6 @@ import { PageProps } from '@/lib/types';
 
 export const revalidate = 60;
 
-export const runtime = 'edge';
 
 export async function GET(_req: Request, { params }: { params: PageProps }) {
   const { slug } = await params;

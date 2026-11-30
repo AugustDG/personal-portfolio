@@ -1,0 +1,31 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "personal-portfolio",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-11-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "services": [
+    {
+      // OpenNext calls back into this Worker for revalidation.
+      "binding": "WORKER_SELF_REFERENCE",
+      "service": "personal-portfolio"
+    }
+  ],
+  "r2_buckets": [
+    {
+      // Next's data and ISR cache.
+      "binding": "NEXT_INC_CACHE_R2_BUCKET",
+      "bucket_name": "portfolio-next-cache"
+    }
+  ],
+  "vars": {
+    "CMS_URL": "https://cms.augustopinheiro.com"
+  },
+  "observability": {
+    "enabled": true
+  }
+}
