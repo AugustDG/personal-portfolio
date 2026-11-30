@@ -7,7 +7,6 @@ import { PageProps } from '@/lib/types';
 import { BackLink } from '@/components/BackLink';
 import { ExternalLink } from 'lucide-react';
 
-export const runtime = 'edge';
 
 export async function generateMetadata({
   params,

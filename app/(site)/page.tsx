@@ -4,7 +4,6 @@ import { getProjects, getBlogs, getPhotoGalleries, getSiteMeta } from '@/lib/cms
 import type { Metadata } from 'next';
 import Image from 'next/image';
 
-export const runtime = 'edge';
 
 export async function generateMetadata(): Promise<Metadata> {
   const base = process.env.PUBLIC_URL?.replace(/\/$/, '') || '';

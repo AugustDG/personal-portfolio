@@ -2,7 +2,6 @@ import { NextResponse } from "next/server";
 import { getBlogs } from "@/lib/cms";
 import { getBaseUrl } from "../../api/utils/base-url";
 
-export const runtime = "edge";
 
 export async function GET() {
   const base = getBaseUrl();
