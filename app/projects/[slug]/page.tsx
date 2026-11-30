@@ -2,7 +2,7 @@ import { MarkdownRenderer } from '@/components/MarkdownRenderer';
 import Image from 'next/image';
 import { TagPill } from '@/components/TagPill';
 import type { Metadata } from 'next';
-import { getProject } from '@/lib/directus';
+import { getProject } from '@/lib/cms';
 import { PageProps } from '@/lib/types';
 import { BackLink } from '@/components/BackLink';
 import { ExternalLink } from 'lucide-react';

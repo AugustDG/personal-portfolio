@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server';
-import { getPhotoGalleries } from '@/lib/directus';
+import { getPhotoGalleries } from '@/lib/cms';
 import { PageProps } from '@/lib/types';
 
 export const revalidate = 60; // photos cache

@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { StaggerItem } from '@/components/motion/StaggerItem';
-import { getProjects, getBlogs, getPhotoGalleries, getSiteMeta } from '@/lib/directus';
+import { getProjects, getBlogs, getPhotoGalleries, getSiteMeta } from '@/lib/cms';
 import type { Metadata } from 'next';
 import Image from 'next/image';
 

@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import { StaggerItem } from '@/components/motion/StaggerItem';
-import { getProjects } from '@/lib/directus';
+import { getProjects } from '@/lib/cms';
 import type { Metadata } from 'next';
 
 export async function generateMetadata(): Promise<Metadata> {

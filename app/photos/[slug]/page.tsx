@@ -1,7 +1,7 @@
 import { TagPill } from '@/components/TagPill';
 import { PhotosImagesClient } from './client';
 import type { Metadata } from 'next';
-import { getPhotoGallery, getPhotoGalleries } from '@/lib/directus';
+import { getPhotoGallery, getPhotoGalleries } from '@/lib/cms';
 import { PageProps } from '@/lib/types';
 import { BackLink } from '@/components/BackLink';
 

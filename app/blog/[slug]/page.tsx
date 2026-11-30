@@ -1,4 +1,4 @@
-import { getBlog } from '@/lib/directus';
+import { getBlog } from '@/lib/cms';
 import Image from 'next/image';
 import ClientBlogEnhancements from './client';
 import { ClientDateTime } from '@/components/ClientDateTime';

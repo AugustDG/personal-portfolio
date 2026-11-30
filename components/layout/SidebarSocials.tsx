@@ -1,4 +1,4 @@
-import { getSiteMeta, getProjects, getBlogs, getPhotoGalleries } from '@/lib/directus';
+import { getSiteMeta, getProjects, getBlogs, getPhotoGalleries } from '@/lib/cms';
 
 export default async function SidebarSocials() {
   // Fetch all sidebar data in parallel for performance

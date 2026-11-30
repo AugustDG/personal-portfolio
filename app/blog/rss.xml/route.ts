@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { getBlogs } from "@/lib/directus";
+import { getBlogs } from "@/lib/cms";
 import { getBaseUrl } from "../../api/utils/base-url";
 
 export const runtime = "edge";

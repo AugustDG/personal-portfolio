@@ -3,7 +3,7 @@ import React from "react";
 import { motion } from "framer-motion";
 import { Tooltip } from "@/components/ui/Tooltip";
 import { TagPill } from "@/components/TagPill"; // in case we reuse tags later
-import type { BlogPost } from "@/lib/directus";
+import type { BlogPost } from "@/lib/cms";
 
 interface Props {
   post: BlogPost;

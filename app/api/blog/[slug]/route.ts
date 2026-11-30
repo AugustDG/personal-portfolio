@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server';
-import { getBlogs } from '@/lib/directus';
+import { getBlogs } from '@/lib/cms';
 import { PageProps } from '@/lib/types';
 
 export const revalidate = 60;

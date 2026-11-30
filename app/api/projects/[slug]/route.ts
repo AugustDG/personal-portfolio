@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server';
-import { getProject } from '@/lib/directus';
+import { getProject } from '@/lib/cms';
 import { PageProps } from '@/lib/types';
 
 export const revalidate = 60; // follow list cache
