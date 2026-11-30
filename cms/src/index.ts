@@ -32,6 +32,7 @@ export default {
     // end the Access session on logout.
     if (accessEnabled(env as Record<string, unknown>) && request.method === 'GET') {
       if (pathname === '/auth/login') return Response.redirect(new URL('/admin', request.url).href, 302)
+
       if (pathname === '/auth/logout') {
         return Response.redirect(new URL('/cdn-cgi/access/logout', request.url).href, 302)
       }

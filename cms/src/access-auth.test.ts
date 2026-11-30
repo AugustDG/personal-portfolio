@@ -63,6 +63,7 @@ beforeAll(async () => {
     'fetch',
     vi.fn(async (url: string) => {
       expect(url).toBe(`https://${TEAM}/cdn-cgi/access/certs`)
+
       return new Response(JSON.stringify({ keys: [jwk] }))
     }),
   )
