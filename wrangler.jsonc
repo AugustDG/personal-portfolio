@@ -4,6 +4,7 @@
   "main": ".open-next/worker.js",
   "compatibility_date": "2026-11-01",
   "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "routes": [{ "pattern": "augustopinheiro.com", "custom_domain": true }],
   "assets": {
     "directory": ".open-next/assets",
     "binding": "ASSETS"
@@ -15,11 +16,11 @@
       "service": "personal-portfolio"
     }
   ],
-  "r2_buckets": [
+  "kv_namespaces": [
     {
       // Next's data and ISR cache.
-      "binding": "NEXT_INC_CACHE_R2_BUCKET",
-      "bucket_name": "portfolio-next-cache"
+      "binding": "NEXT_INC_CACHE_KV",
+      "id": "bd5b9527968c42a7923b72a2df743949"
     }
   ],
   "vars": {
