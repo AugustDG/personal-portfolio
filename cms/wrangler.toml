@@ -30,6 +30,8 @@ id = "6529d9192730442cbf54a048f5d9f186"
 
 # Environment variables
 [vars]
+# Cloudflare Access in front of /admin* and /auth*; the AUD tag is the ACCESS_AUD secret.
+ACCESS_TEAM_DOMAIN = "happyfir.cloudflareaccess.com"
 ENVIRONMENT = "production"
 BETTER_AUTH_URL = "https://cms.augustopinheiro.com"
 CORS_ORIGINS = "http://localhost:3000,http://127.0.0.1:3000,https://augustopinheiro.com"
