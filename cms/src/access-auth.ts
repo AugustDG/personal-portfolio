@@ -122,8 +122,11 @@ async function verifyAccessToken(token: string, team: string, aud: string): Prom
   const audiences = Array.isArray(claims.aud) ? claims.aud : [claims.aud]
 
   if (claims.iss !== `https://${team}`) return null
+
   if (!audiences.includes(aud)) return null
+
   if (typeof claims.exp !== 'number' || claims.exp <= now) return null
+
   if (typeof claims.nbf === 'number' && claims.nbf > now + 60) return null
 
   return claims
